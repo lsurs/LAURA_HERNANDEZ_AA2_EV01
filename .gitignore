@@ -1,0 +1,2 @@
+target/\n.idea/\n.vscode/\n*.iml\n.env\n
+target/
